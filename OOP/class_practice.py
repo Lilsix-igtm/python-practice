@@ -120,7 +120,7 @@ class Update:
             if u['name'] == name:
                 u['score'] = new_score
                 print('Name Found!') 
-                print(u)
+                # print(u)
             print(u)
             
         

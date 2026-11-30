@@ -1,9 +1,27 @@
 #for loop
 
-people = ['Christopher', 'Susan']
+people = ['Christopher', 'Susan',
+          
+           {
+              'name' : 'Harrison', 
+              'age' : 20
+          },
 
-for name in people:
-    print(name)
+           {
+              'name' : 'John',
+              'age' : 40
+          }]
+
+iii = 'Harrison'
+
+guy = [
+ 
+        
+]
+
+for n in people:
+    if isinstance(n, dict) and n['name'] == 'Harrison':
+        print(n)
 
 for i in range(5):
     print(people[i % len(people)])
